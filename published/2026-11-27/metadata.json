@@ -21,23 +21,24 @@
     "linkedin": "9523de1a9f7d6c5faf44dc08d8550b06ce6a3acf9a098647b523f47769899dab"
   },
   "published_sha256": {
-    "pages": "8bd5704cb471c793b5ff6e2319717b8ea7cf81d6f6abe5100add06a1e2749f74",
-    "telegram": "f7aff2e5f40533b3127274acb1ba3ffea3eb4cc3fc472b6918d4821ee4c8c536",
-    "linkedin": "488f7d11174d39c63eae21be3b099e1a9d1e90812eaeef9d8a4ec9a641335503"
+    "pages": "6b0db517c7ba8b0cdf84fff2bf253e909525f9860ec5ae5a2874ded52a94e86f",
+    "telegram": "cf6c11aa69beea8fc9954afd8ed24d2ecfe61a1fdb8d39156245e4b3829facd5",
+    "linkedin": "5c617e025fdaa2fc1f68ec129a09435a281bc111054b1d9652250ee042d73b9b"
   },
   "publication_changes": [
     "Title/date moved to Jekyll front matter for display; editorial body unchanged",
-    "Temporary social homepage notices replaced with canonical article link"
+    "Temporary social homepage notices replaced with canonical article link",
+    "Public text uses LF line endings; original review byte hashes retained separately"
   ],
   "cover": {
-    "status": "approved",
+    "status": "published",
     "path": "assets/covers/2026-11-27/hero.png",
     "alt": "Spatial Signals, неделя48, 2026: чем проверить спутниковую карту леса. IrriWatch: учет воды в регионе. WorldBridge: сцена из разрозненных снимков. GeoIntelX: геологический архив Анголы.",
     "generation": "builtin_imagegen",
     "sha256": "1517191a213d864f199cb2d66a3eb34165f41cad04efd6d78262dec024d78c0e"
   },
   "github_pages": {
-    "status": "published_expected_after_main_deploy",
+    "status": "published_verified",
     "post_path": "site/_posts/2026-11-27-checking-satellite-forest-maps.md",
     "url": "https://karimdatamaster.github.io/spatial-signals-pages/2026/11/27/checking-satellite-forest-maps/"
   },
@@ -45,5 +46,6 @@
     "telegram",
     "linkedin"
   ],
-  "public_safety": "PASS: public primary sources; original generated cover; no private payloads or credentials"
+  "public_safety": "PASS: public primary sources; original generated cover; no private payloads or credentials",
+  "published_at": "2026-11-30"
 }
