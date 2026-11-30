@@ -1,0 +1,49 @@
+{
+  "status": "published",
+  "issue_date": "2026-11-27",
+  "week": 48,
+  "period": {
+    "start": "2026-11-21",
+    "end": "2026-11-27"
+  },
+  "title": "Чем проверить спутниковую карту леса",
+  "slug": "checking-satellite-forest-maps",
+  "approved_at": "2026-11-30",
+  "approval": "owner_explicit_publication_instruction",
+  "main_signals": 5,
+  "practical_updates": 1,
+  "source_count": 9,
+  "primary_source_count": 9,
+  "source_verification_date": "2026-11-30",
+  "approved_review_sha256": {
+    "pages": "8bd5704cb471c793b5ff6e2319717b8ea7cf81d6f6abe5100add06a1e2749f74",
+    "telegram": "ec2e04584820761d120316bc6ecbf4bb800a88b467943c130fde30fc95b91261",
+    "linkedin": "9523de1a9f7d6c5faf44dc08d8550b06ce6a3acf9a098647b523f47769899dab"
+  },
+  "published_sha256": {
+    "pages": "8bd5704cb471c793b5ff6e2319717b8ea7cf81d6f6abe5100add06a1e2749f74",
+    "telegram": "f7aff2e5f40533b3127274acb1ba3ffea3eb4cc3fc472b6918d4821ee4c8c536",
+    "linkedin": "488f7d11174d39c63eae21be3b099e1a9d1e90812eaeef9d8a4ec9a641335503"
+  },
+  "publication_changes": [
+    "Title/date moved to Jekyll front matter for display; editorial body unchanged",
+    "Temporary social homepage notices replaced with canonical article link"
+  ],
+  "cover": {
+    "status": "approved",
+    "path": "assets/covers/2026-11-27/hero.png",
+    "alt": "Spatial Signals, неделя48, 2026: чем проверить спутниковую карту леса. IrriWatch: учет воды в регионе. WorldBridge: сцена из разрозненных снимков. GeoIntelX: геологический архив Анголы.",
+    "generation": "builtin_imagegen",
+    "sha256": "1517191a213d864f199cb2d66a3eb34165f41cad04efd6d78262dec024d78c0e"
+  },
+  "github_pages": {
+    "status": "published_expected_after_main_deploy",
+    "post_path": "site/_posts/2026-11-27-checking-satellite-forest-maps.md",
+    "url": "https://karimdatamaster.github.io/spatial-signals-pages/2026/11/27/checking-satellite-forest-maps/"
+  },
+  "manual_channels": [
+    "telegram",
+    "linkedin"
+  ],
+  "public_safety": "PASS: public primary sources; original generated cover; no private payloads or credentials"
+}
